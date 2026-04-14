@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>About Us — PurePress Oils</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="index.html" class="logo">
+        <span class="logo-icon">&#9685;</span> PurePress
+      </a>
+      <nav>
+        <a href="index.html">Home</a>
+        <a href="products.html">Products</a>
+        <a href="benefits.html">Benefits</a>
+        <a href="about.html" class="active">About Us</a>
+        <a href="products.html" class="btn-nav">Shop Now</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="page-hero">
+    <div class="container">
+      <h1>Our Story</h1>
+      <p>Born from a grandmother's kitchen, grown into a mission for honest food.</p>
+    </div>
+  </section>
+
+  <!-- STORY -->
+  <section class="section">
+    <div class="container two-col two-col-about">
+      <div class="two-col-text">
+        <h2>From Farm to Bottle — No Shortcuts</h2>
+        <p>PurePress was founded in 2021 by Rajan and Sunita Verma after Rajan's mother fell ill and doctors linked her condition to years of consuming heavily refined oils laced with residual solvents.</p>
+        <p>Rajan spent six months sourcing a traditional wooden cold press (ghani) and working with farmers in Rajasthan to get raw organic mustard seeds. The first batch of 50 bottles sold out in a week — and PurePress was born.</p>
+        <p>Today we work with a network of 40+ organic farms across India. Every seed is tested for pesticide residue before pressing. Every bottle is filled, sealed, and dispatched within days of pressing — not months.</p>
+      </div>
+      <div class="stat-grid">
+        <div class="stat-box">
+          <span class="stat-num">40+</span>
+          <span class="stat-label">Partner Farms</span>
+        </div>
+        <div class="stat-box">
+          <span class="stat-num">6</span>
+          <span class="stat-label">Oils</span>
+        </div>
+        <div class="stat-box">
+          <span class="stat-num">12k+</span>
+          <span class="stat-label">Happy Customers</span>
+        </div>
+        <div class="stat-box">
+          <span class="stat-num">48hr</span>
+          <span class="stat-label">Press to Dispatch</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- VALUES -->
+  <section class="section section-light">
+    <div class="container">
+      <div class="section-header">
+        <h2>What We Stand For</h2>
+      </div>
+      <div class="values-grid">
+        <div class="value-card">
+          <div class="value-icon">&#127807;</div>
+          <h3>100% Organic</h3>
+          <p>We source exclusively from certified organic farms. No pesticides, no synthetic fertilisers, ever. We verify every batch.</p>
+        </div>
+        <div class="value-card">
+          <div class="value-icon">&#128717;</div>
+          <h3>Honest Processing</h3>
+          <p>Cold pressed below 49°C. No hexane. No bleaching. No deodorising. What goes in comes out — just in liquid form.</p>
+        </div>
+        <div class="value-card">
+          <div class="value-icon">&#127757;</div>
+          <h3>Farmer First</h3>
+          <p>We pay farmers 20–30% above market price and offer advance payments at sowing. Healthy farmers grow healthy crops.</p>
+        </div>
+        <div class="value-card">
+          <div class="value-icon">&#9851;</div>
+          <h3>Minimal Packaging</h3>
+          <p>Glass bottles, recycled cardboard. We're working toward a bottle-return programme launching in late 2026.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROCESS -->
+  <section class="section">
+    <div class="container">
+      <div class="section-header">
+        <h2>How We Press</h2>
+        <p>A simple, five-step process with no shortcuts</p>
+      </div>
+      <div class="process-steps">
+        <div class="process-step">
+          <div class="step-num">01</div>
+          <h3>Source</h3>
+          <p>Seeds sourced from verified organic farms. Tested for moisture, pesticide residue, and oil content before acceptance.</p>
+        </div>
+        <div class="process-arrow">&#8594;</div>
+        <div class="process-step">
+          <div class="step-num">02</div>
+          <h3>Clean</h3>
+          <p>Seeds cleaned of dust, stones, and foreign matter using dry air filtration. No washing (which would add moisture).</p>
+        </div>
+        <div class="process-arrow">&#8594;</div>
+        <div class="process-step">
+          <div class="step-num">03</div>
+          <h3>Press</h3>
+          <p>Cold pressed using stainless steel screw presses at below 49°C. Pressing is slow and continuous to prevent heat build-up.</p>
+        </div>
+        <div class="process-arrow">&#8594;</div>
+        <div class="process-step">
+          <div class="step-num">04</div>
+          <h3>Settle</h3>
+          <p>Raw oil settles in stainless tanks for 24–36 hours. Natural sediment sinks. No centrifuge, no filter press chemicals.</p>
+        </div>
+        <div class="process-arrow">&#8594;</div>
+        <div class="process-step">
+          <div class="step-num">05</div>
+          <h3>Bottle</h3>
+          <p>Filled into clean glass bottles, sealed with tamper-evident caps, labelled, and dispatched — all within 48 hours.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="section section-dark" id="contact">
+    <div class="container">
+      <div class="section-header light-header">
+        <h2>Get in Touch</h2>
+        <p>Questions about an order, wholesale enquiries, or just want to say hello</p>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-form">
+          <form onsubmit="handleSubmit(event)">
+            <div class="form-group">
+              <label for="name">Name</label>
+              <input type="text" id="name" placeholder="Your name" />
+            </div>
+            <div class="form-group">
+              <label for="email">Email</label>
+              <input type="email" id="email" placeholder="you@example.com" />
+            </div>
+            <div class="form-group">
+              <label for="message">Message</label>
+              <textarea id="message" rows="4" placeholder="How can we help?"></textarea>
+            </div>
+            <button type="submit" class="btn-primary full-width">Send Message</button>
+          </form>
+          <p id="form-success" class="form-success hidden">Thanks! We'll get back to you within 24 hours.</p>
+        </div>
+        <div class="contact-details">
+          <div class="contact-item">
+            <span class="contact-icon">&#9993;</span>
+            <div>
+              <strong>Email</strong>
+              <p>hello@purepress.in</p>
+            </div>
+          </div>
+          <div class="contact-item">
+            <span class="contact-icon">&#128222;</span>
+            <div>
+              <strong>Phone</strong>
+              <p>+91 98765 43210</p>
+              <small>Mon–Sat, 9am–6pm IST</small>
+            </div>
+          </div>
+          <div class="contact-item">
+            <span class="contact-icon">&#127968;</span>
+            <div>
+              <strong>Our Press Unit</strong>
+              <p>Plot 12, Industrial Area,<br>Jaipur, Rajasthan 302001</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="logo">&#9685; PurePress</span>
+        <p>Bringing ancient wisdom to modern kitchens through honest, cold pressed oils.</p>
+      </div>
+      <div class="footer-links">
+        <h4>Quick Links</h4>
+        <a href="index.html">Home</a>
+        <a href="products.html">Products</a>
+        <a href="benefits.html">Benefits</a>
+        <a href="about.html">About Us</a>
+      </div>
+      <div class="footer-contact">
+        <h4>Contact</h4>
+        <p>hello@purepress.in</p>
+        <p>+91 98765 43210</p>
+        <p>Mon–Sat, 9am–6pm</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 PurePress Oils. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script>
+    function handleSubmit(e) {
+      e.preventDefault();
+      document.getElementById('form-success').classList.remove('hidden');
+      e.target.reset();
+    }
+  </script>
+
+</body>
+</html>

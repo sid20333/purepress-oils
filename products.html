@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Products — PurePress Oils</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="index.html" class="logo">
+        <span class="logo-icon">&#9685;</span> PurePress
+      </a>
+      <nav>
+        <a href="index.html">Home</a>
+        <a href="products.html" class="active">Products</a>
+        <a href="benefits.html">Benefits</a>
+        <a href="about.html">About Us</a>
+        <a href="products.html" class="btn-nav">Shop Now</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- PAGE HEADER -->
+  <section class="page-hero">
+    <div class="container">
+      <h1>Our Oils</h1>
+      <p>Every bottle is single-origin, cold pressed within 48 hours of sourcing the seeds.</p>
+    </div>
+  </section>
+
+  <!-- PRODUCT LISTING -->
+  <section class="section">
+    <div class="container">
+
+      <div class="product-list">
+
+        <!-- Mustard -->
+        <div class="product-detail-card">
+          <div class="pdc-visual mustard-bg">
+            <span class="product-emoji-lg">🌻</span>
+          </div>
+          <div class="pdc-body">
+            <span class="badge">Bestseller</span>
+            <h2>Cold Pressed Mustard Oil</h2>
+            <p class="pdc-sub">750 ml glass bottle</p>
+            <p>Extracted from premium brown mustard seeds sourced from Rajasthan. Our cold pressed mustard oil retains its characteristic pungency, glucosinolates, and omega-3 fatty acids — perfect for traditional Indian cooking, pickling, and hair care.</p>
+            <ul class="pdc-highlights">
+              <li>Rich in omega-3 &amp; omega-6 fatty acids</li>
+              <li>Natural antimicrobial properties</li>
+              <li>Ideal for high-heat cooking &amp; tadkas</li>
+              <li>Unrefined, unfiltered, unbleached</li>
+            </ul>
+            <div class="pdc-footer">
+              <span class="price-lg">&#8377;500</span>
+              <button class="btn-primary" onclick="addedToCart(this)">Add to Cart</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Sesame -->
+        <div class="product-detail-card">
+          <div class="pdc-visual sesame-bg">
+            <span class="product-emoji-lg">✨</span>
+          </div>
+          <div class="pdc-body">
+            <span class="badge badge-green">Popular</span>
+            <h2>Cold Pressed Sesame Oil</h2>
+            <p class="pdc-sub">750 ml glass bottle</p>
+            <p>Pressed from hulled white sesame seeds grown in Gujarat. Called "gingelly oil" in South India, this golden oil is prized in Ayurveda for its antioxidant sesamin and sesamolin content, and is a staple in South Indian cuisine.</p>
+            <ul class="pdc-highlights">
+              <li>High in vitamin E &amp; B-complex</li>
+              <li>Sesamin — a powerful lignan antioxidant</li>
+              <li>Great for stir-frying, dressings &amp; massage</li>
+              <li>Traditional Ayurvedic oil pulling oil</li>
+            </ul>
+            <div class="pdc-footer">
+              <span class="price-lg">&#8377;500</span>
+              <button class="btn-primary" onclick="addedToCart(this)">Add to Cart</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Coconut -->
+        <div class="product-detail-card">
+          <div class="pdc-visual coconut-bg">
+            <span class="product-emoji-lg">🥥</span>
+          </div>
+          <div class="pdc-body">
+            <span class="badge badge-gold">Virgin</span>
+            <h2>Cold Pressed Virgin Coconut Oil</h2>
+            <p class="pdc-sub">750 ml glass bottle</p>
+            <p>Made from fresh coconut milk from Kerala's coastal farms — not from dried copra. This is true virgin coconut oil with a fresh, light coconut fragrance. Ideal for cooking, baking, skincare, and hair conditioning.</p>
+            <ul class="pdc-highlights">
+              <li>Medium-chain triglycerides (MCTs)</li>
+              <li>Lauric acid with antimicrobial properties</li>
+              <li>No trans fats, no hydrogenation</li>
+              <li>Dual use: cooking &amp; personal care</li>
+            </ul>
+            <div class="pdc-footer">
+              <span class="price-lg">&#8377;500</span>
+              <button class="btn-primary" onclick="addedToCart(this)">Add to Cart</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Flaxseed -->
+        <div class="product-detail-card">
+          <div class="pdc-visual flax-bg">
+            <span class="product-emoji-lg">🌿</span>
+          </div>
+          <div class="pdc-body">
+            <span class="badge badge-blue">New</span>
+            <h2>Cold Pressed Flaxseed Oil</h2>
+            <p class="pdc-sub">750 ml glass bottle</p>
+            <p>Pressed from golden flaxseeds (alsi) grown in Madhya Pradesh. Among the richest plant sources of alpha-linolenic acid (ALA), an omega-3 fatty acid. Best used cold — as a supplement, in smoothies, or drizzled on salads.</p>
+            <ul class="pdc-highlights">
+              <li>57% alpha-linolenic acid (ALA omega-3)</li>
+              <li>High in dietary lignans</li>
+              <li>Supports heart &amp; joint health</li>
+              <li>Best consumed cold, not for frying</li>
+            </ul>
+            <div class="pdc-footer">
+              <span class="price-lg">&#8377;500</span>
+              <button class="btn-primary" onclick="addedToCart(this)">Add to Cart</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Groundnut -->
+        <div class="product-detail-card">
+          <div class="pdc-visual groundnut-bg">
+            <span class="product-emoji-lg">🥜</span>
+          </div>
+          <div class="pdc-body">
+            <h2>Cold Pressed Groundnut Oil</h2>
+            <p class="pdc-sub">750 ml glass bottle</p>
+            <p>Pressed from freshly harvested peanuts from Andhra Pradesh. This bold, nutty oil is a cooking essential across India — suitable for deep frying, sautéing, and traditional curries. High smoke point makes it versatile.</p>
+            <ul class="pdc-highlights">
+              <li>High in monounsaturated fats (MUFA)</li>
+              <li>Contains resveratrol — antioxidant</li>
+              <li>High smoke point — great for frying</li>
+              <li>Rich, authentic peanut flavour</li>
+            </ul>
+            <div class="pdc-footer">
+              <span class="price-lg">&#8377;500</span>
+              <button class="btn-primary" onclick="addedToCart(this)">Add to Cart</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Black Seed -->
+        <div class="product-detail-card">
+          <div class="pdc-visual blackseed-bg">
+            <span class="product-emoji-lg">🖤</span>
+          </div>
+          <div class="pdc-body">
+            <span class="badge badge-purple">Rare</span>
+            <h2>Cold Pressed Black Seed Oil</h2>
+            <p class="pdc-sub">750 ml glass bottle</p>
+            <p>Pressed from Nigella sativa (kalonji) seeds — revered across cultures for millennia. Called "the seed of blessing", this dark, pungent oil contains thymoquinone, one of the most studied natural compounds for immunity and inflammation.</p>
+            <ul class="pdc-highlights">
+              <li>Rich in thymoquinone</li>
+              <li>Traditionally used for immunity</li>
+              <li>Anti-inflammatory properties</li>
+              <li>Can be used topically or ingested</li>
+            </ul>
+            <div class="pdc-footer">
+              <span class="price-lg">&#8377;500</span>
+              <button class="btn-primary" onclick="addedToCart(this)">Add to Cart</button>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- CART TOAST -->
+  <div id="cart-toast" class="cart-toast hidden">&#10003; Added to cart!</div>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="logo">&#9685; PurePress</span>
+        <p>Bringing ancient wisdom to modern kitchens through honest, cold pressed oils.</p>
+      </div>
+      <div class="footer-links">
+        <h4>Quick Links</h4>
+        <a href="index.html">Home</a>
+        <a href="products.html">Products</a>
+        <a href="benefits.html">Benefits</a>
+        <a href="about.html">About Us</a>
+      </div>
+      <div class="footer-contact">
+        <h4>Contact</h4>
+        <p>hello@purepress.in</p>
+        <p>+91 98765 43210</p>
+        <p>Mon–Sat, 9am–6pm</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 PurePress Oils. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script>
+    function addedToCart(btn) {
+      const toast = document.getElementById('cart-toast');
+      toast.classList.remove('hidden');
+      setTimeout(() => toast.classList.add('hidden'), 2000);
+    }
+  </script>
+
+</body>
+</html>
